@@ -8,10 +8,11 @@ on:
   push:
     branches: [main, feature/github-actions-cicd]
 
-  workflow_dispatch:
+    workflow_dispatch:
 
-    schedule:
-    - cron: '0 4 * * *' # Daily 09:00 AM Pakistan Time
+  schedule:
+    - cron: '0 4 * * *' # Daily 09:00 AM Pakistan
+    - cron: '0 7 * * *' # Daily 12:00 PM Pakistan
 
 permissions:
   contents: read
