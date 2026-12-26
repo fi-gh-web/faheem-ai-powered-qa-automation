@@ -8,7 +8,7 @@ on:
   push:
     branches: [main, feature/github-actions-cicd]
 
-    workflow_dispatch:
+  workflow_dispatch:
 
   schedule:
     - cron: '0 4 * * *' # Daily 09:00 AM Pakistan
