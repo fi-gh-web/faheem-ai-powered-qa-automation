@@ -10,8 +10,7 @@ on:
 
   workflow_dispatch:
 
-    schedule:
-    - cron: '0 4 * * *'  # Daily 09:00 AM Pakistan
+  schedule:
     - cron: '30 7 * * *' # Daily 12:30 PM Pakistan
 
 permissions:
